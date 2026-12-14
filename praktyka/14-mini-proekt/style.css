@@ -1,0 +1,146 @@
+* { box-sizing: border-box; }
+
+body {
+  font-family: system-ui;
+  margin: 0;
+  padding: 24px;
+  color: rgb(0, 0, 0);
+  background: #ffffff;
+}
+
+.rozklad {
+  display: grid;
+  grid-template-columns: 150px 1fr 1fr 1fr 1fr 1fr;
+  grid-template-rows: 64px 49px repeat(5, minmax(132px, auto));
+  grid-template-areas:
+    "zagolovok zagolovok zagolovok zagolovok zagolovok zagolovok"
+    "chas0   pon   wt   sr   chet   pyat"
+    "chas1   pon1  wt1  sr1  chet1  pyat1"
+    "chas2   pon2  wt2  sr2  chet2  pyat2"
+    "chas3   pon3  wt3  sr3  chet3  pyat3"
+    "chas4   pon4  wt4  sr4  chet4  pyat4"
+    "chas5   pon5  wt5  sr5  chet5  pyat5";
+  gap: 7px;
+  border: 4px solid #6a1b9a;
+  border-radius: 16px;
+  padding: 5px;
+  overflow: hidden;
+  max-width: 1150px;
+  margin: 0 auto;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(106, 27, 154, 0.15);
+}
+
+
+.zagolovok {
+  background: #6a1b9a;
+  color: #fff;
+  font-size: 1.4rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 20px;
+  text-align: center;
+  margin: -5px -5px 0 -5px;
+}
+
+.chas0, .chas1, .chas2, .chas3, .chas4, .chas5 {
+  background: #e1bee7;
+  border-radius: 6px; 
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #4a148c;
+  border-bottom: 2px solid #9c27b0;
+}
+
+.den {
+  background: #ce93d8;
+  font-weight: 700;
+  border-radius: 6px; 
+  text-align: center;
+  font-size: 1.05rem;
+  color: #4a148c;
+  border-bottom: 2px solid #9c27b0;
+  min-width: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.para {
+  border: 2px solid #9c27b0;
+  padding: 12px 14px;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  border-radius: 6px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: flex-start;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.zagolovok { grid-area: zagolovok; }
+
+.chas0 { grid-area: chas0;}
+.chas1 { grid-area: chas1;}
+.chas2 { grid-area: chas2;}
+.chas3 { grid-area: chas3;}
+.chas4 { grid-area: chas4;}
+.chas5 { grid-area: chas5;}
+
+.pon { grid-area: pon; }
+.wt  { grid-area: wt; }
+.sr  { grid-area: sr; }
+.chet{ grid-area: chet; }
+.pyat{ grid-area: pyat; }
+
+.pon1 { grid-area: pon1; }
+.pon2 { grid-area: pon2; }
+.pon3 { grid-area: pon3; }
+.pon4 { grid-area: pon4; }
+.pon5 { grid-area: pon5; }
+
+.wt1  { grid-area: wt1; }
+.wt2  { grid-area: wt2; }
+.wt3  { grid-area: wt3; }
+.wt4  { grid-area: wt4; }
+.wt5  { grid-area: wt5; }
+
+.sr1  { grid-area: sr1; }
+.sr2  { grid-area: sr2; }
+.sr3  { grid-area: sr3; }
+.sr4  { grid-area: sr4; }
+.sr5  { grid-area: sr5; }
+
+.chet1 { grid-area: chet1; }
+.chet2 { grid-area: chet2; }
+.chet3 { grid-area: chet3; }
+.chet4 { grid-area: chet4; }
+.chet5 { grid-area: chet5; }
+
+.pyat1 { grid-area: pyat1; }
+.pyat2 { grid-area: pyat2; }
+.pyat3 { grid-area: pyat3; }
+.pyat4 { grid-area: pyat4; }
+.pyat5 { grid-area: pyat5; }
+
+.vilno {
+  justify-content: center;
+  text-align: center;
+  color: #8e24aa;
+  font-style: italic;
+  align-items: center;
+  width: 100%;
+}
+
+.predmet { font-weight: 700; color: #6a1b9a; min-width: 0; overflow-wrap: anywhere; word-break: break-word; }
+.typ, .aud { font-size: 0.85rem; color: #4a148c; min-width: 0; overflow-wrap: anywhere; word-break: break-word; }
