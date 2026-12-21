@@ -1,4 +1,9 @@
-"""Робота 13: проста гра — гравець, ворог, зіткнення, рахунок."""
+"""Робота 13: проста гра — гравець, ворог, зіткнення, рахунок.
+
+Потрібен pygame-ce:  python -m pip install pygame-ce
+Запуск:     python praktyka/13-hra/hra.py
+Перевірка:  python praktyka/13-hra/perevir.py
+"""
 import random
 import pygame
 
