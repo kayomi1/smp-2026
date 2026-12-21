@@ -4,7 +4,7 @@ body {
   font-family: system-ui;
   margin: 0;
   padding: 24px;
-  color: rgb(0, 0, 0);
+  color: #000000;
   background: #ffffff;
 }
 
@@ -14,7 +14,7 @@ body {
   grid-template-rows: 64px 49px repeat(5, minmax(132px, auto));
   grid-template-areas:
     "zagolovok zagolovok zagolovok zagolovok zagolovok zagolovok"
-    "chas0   pon   wt   sr   chet   pyat"
+    "chas-top   pon   wt   sr   chet   pyat"
     "chas1   pon1  wt1  sr1  chet1  pyat1"
     "chas2   pon2  wt2  sr2  chet2  pyat2"
     "chas3   pon3  wt3  sr3  chet3  pyat3"
@@ -28,7 +28,7 @@ body {
   max-width: 1150px;
   margin: 0 auto;
   background: #fff;
-  box-shadow: 0 8px 24px rgba(106, 27, 154, 0.15);
+  box-shadow: 0 8px 24px #7424ad26;
 }
 
 
@@ -45,7 +45,7 @@ body {
   margin: -5px -5px 0 -5px;
 }
 
-.chas0, .chas1, .chas2, .chas3, .chas4, .chas5 {
+.chas-top, .chas1, .chas2, .chas3, .chas4, .chas5 {
   background: #e1bee7;
   border-radius: 6px; 
   font-weight: 700;
@@ -90,18 +90,12 @@ body {
 
 .zagolovok { grid-area: zagolovok; }
 
-.chas0 { grid-area: chas0;}
-.chas1 { grid-area: chas1;}
-.chas2 { grid-area: chas2;}
-.chas3 { grid-area: chas3;}
-.chas4 { grid-area: chas4;}
-.chas5 { grid-area: chas5;}
-
-.pon { grid-area: pon; }
-.wt  { grid-area: wt; }
-.sr  { grid-area: sr; }
-.chet{ grid-area: chet; }
-.pyat{ grid-area: pyat; }
+.chas-top { grid-area: chas-top;}
+.chas1  { grid-area: chas1; }
+.chas2  { grid-area: chas2; }
+.chas3  { grid-area: chas3; }
+.chas4  { grid-area: chas4; }
+.chas5  { grid-area: chas5; }
 
 .pon1 { grid-area: pon1; }
 .pon2 { grid-area: pon2; }
